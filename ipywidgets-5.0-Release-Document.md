@@ -9,6 +9,8 @@ Most of the widget code from the ipywidgets 4.x series should still work in ipyw
 
 - For IPython 3.x widgets to ipywidgets 4.x (the first standalone release of the widgets), see [this wiki page](ipywidgets4-release)  
 - For IPython 2.x widgets to IPython 3.x widget, see [this wiki page](https://github.com/ipython/ipython/wiki/IPython-3.0-comm-and-widget-migration-document)  
+
+
 ## User Focused
 TODO
 ## Widget Author Focused
@@ -70,3 +72,4 @@ TODO
 [#193 Decouple](https://github.com/ipython/ipywidgets/pull/193)  
 [#190 Comm info dummy widget](https://github.com/ipython/ipywidgets/pull/190)  
 [#175 Remove workaround for comm_info message](https://github.com/ipython/ipywidgets/pull/175)  
+
