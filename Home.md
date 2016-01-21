@@ -9,5 +9,5 @@ Chronologically:
 - ipywidgets 5.x decouples the widget frontend from the notebook frontend, allowing widgets to be used outside of the notebook
 
 ## Release/migration documents
-- [ipywidgets 5.x](ipywidgets5-release)
-- [ipywidgets 4.x](ipywidgets4-release)
+- [ipywidgets 5.0](ipywidgets-5.0-Release-Document)
+- [ipywidgets 4.0](ipywidgets-4.0-Release-Document)
