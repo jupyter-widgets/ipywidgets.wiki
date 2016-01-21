@@ -7,8 +7,8 @@ Additionally, widget alignment and styling has been improved.
 # Migration to ipywidgets 5.0
 Most of the widget code from the ipywidgets 4.x series should still work in ipywidgets 5.0.  However, much of the API has been deprecated and using it will invoke noisey warning messages.  
 
-For IPython 3.x widgets to ipywidgets 4.x (the first standalone release of the widgets), see [this wiki page](ipywidgets4-release)  
-For IPython 2.x widgets to IPython 3.x widget, see [this wiki page](https://github.com/ipython/ipython/wiki/IPython-3.0-comm-and-widget-migration-document)  
+- For IPython 3.x widgets to ipywidgets 4.x (the first standalone release of the widgets), see [this wiki page](ipywidgets4-release)  
+- For IPython 2.x widgets to IPython 3.x widget, see [this wiki page](https://github.com/ipython/ipython/wiki/IPython-3.0-comm-and-widget-migration-document)  
 ## User Focused
 TODO
 ## Widget Author Focused
