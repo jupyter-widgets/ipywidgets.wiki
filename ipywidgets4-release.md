@@ -10,4 +10,4 @@ to
 import ipywidgets
 ```
 
-Also, custom kernel authors will need to add a full state push in the comm open message for widgets and a comm_info comm.  See (here)[https://github.com/ipython/ipywidgets/pull/84] and (here)[https://github.com/ipython/ipywidgets/pull/62]
+Also, custom kernel authors will need to add a full state push in the comm open message for widgets and a comm_info comm.  See [here](https://github.com/ipython/ipywidgets/pull/84) and [here](https://github.com/ipython/ipywidgets/pull/62)
