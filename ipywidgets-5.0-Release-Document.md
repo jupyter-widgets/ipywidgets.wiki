@@ -11,24 +11,24 @@ Most of the widget code from the ipywidgets 4.x series should still work in ipyw
 - For IPython 2.x widgets to IPython 3.x widget, see [this wiki page](https://github.com/ipython/ipython/wiki/IPython-3.0-comm-and-widget-migration-document)  
 
 xxxUser Focused
-- The default widths for widgets have changed so there are short and long widgets, which share widths (ref #208, #221)  
-- The padding and margin of the widget area has been changed so widgets left align to the edge of cells (ref #211)  
-- All widgets now have a default margin of 2px (ref #216) 
-- All of the 4.x styling API has been deprecated in favor of the new Layout based API (ref #219, #272, #298, #309)
-- The css class names applied to widgets have been changed so that they no longer have an ipy prefix (ref #326)  
-- ipywidgets has upgraded its traitlets dependency to traitlets 4.1.  The new traitlets API should be used because the old one is deprecated (ref #327)  
+- The default widths for widgets have changed so there are short and long widgets, which share widths (ref [#208](https://github.com/ipython/ipywidgets/pull/208), [#221](https://github.com/ipython/ipywidgets/pull/221))  
+- The padding and margin of the widget area has been changed so widgets left align to the edge of cells (ref [#211](https://github.com/ipython/ipywidgets/pull/211))  
+- All widgets now have a default margin of 2px (ref [#216](https://github.com/ipython/ipywidgets/pull/216)) 
+- All of the 4.x styling API has been deprecated in favor of the new Layout based API (ref [#219](https://github.com/ipython/ipywidgets/pull/219), [#272](https://github.com/ipython/ipywidgets/pull/272), [#298](https://github.com/ipython/ipywidgets/pull/298), [#309](https://github.com/ipython/ipywidgets/pull/309))
+- The css class names applied to widgets have been changed so that they no longer have an ipy prefix (ref [#326](https://github.com/ipython/ipywidgets/pull/326))  
+- ipywidgets has upgraded its traitlets dependency to traitlets 4.1.  The new traitlets API should be used because the old one is deprecated (ref [#327](https://github.com/ipython/ipywidgets/pull/327))  
 
 
 xxxWidget Author Focused
-- The deprecated Javascript function `WidgetManager.create_model` was removed, use `WidgetManager.new_widget` or `WidgetManager.new_model` instead (ref #217)  
-- The deprecated Javascript function `WidgetView.after_displayed` was removed, use the `WidgetView.displayed` promise or `displayed` event instead (ref #217)  
-- Widget definitions in the frontend are now expected to have default values defined (ref #304)  
+- The deprecated Javascript function `WidgetManager.create_model` was removed, use `WidgetManager.new_widget` or `WidgetManager.new_model` instead (ref [#217](https://github.com/ipython/ipywidgets/pull/217))  
+- The deprecated Javascript function `WidgetView.after_displayed` was removed, use the `WidgetView.displayed` promise or `displayed` event instead (ref [#217](https://github.com/ipython/ipywidgets/pull/217))  
+- Widget definitions in the frontend are now expected to have default values defined (ref [#304](https://github.com/ipython/ipywidgets/pull/304))  
 
 xxxKernel Author Focused
-- Kernel authors no longer need to implement the `CommInfo` widget, a comm_info message is now built into the Jupyter msg spec. (ref #175)  
-- `Jupyter` is used instead of `IPython` in the backend widget registry (ref #299)  
-- A new comm is used to cross validate the frontend version to the backend version once the frontend is loaded.  Kernel authors will need to implement a target handler for this comm, and send their expected front-end version once a comm has been opened.  Optionally the kernel can then wait for the response from the frontend, letting the kernel know whether or not it’s compatible (ref #303, #319)  
-- The widget comm target name was renamed to `jupyter.widget` (ref #311)  
+- Kernel authors no longer need to implement the `CommInfo` widget, a comm_info message is now built into the Jupyter msg spec. (ref [#175](https://github.com/ipython/ipywidgets/pull/175))  
+- `Jupyter` is used instead of `IPython` in the backend widget registry (ref [#299](https://github.com/ipython/ipywidgets/pull/299))  
+- A new comm is used to cross validate the frontend version to the backend version once the frontend is loaded.  Kernel authors will need to implement a target handler for this comm, and send their expected front-end version once a comm has been opened.  Optionally the kernel can then wait for the response from the frontend, letting the kernel know whether or not it’s compatible (ref [#303](https://github.com/ipython/ipywidgets/pull/303), [#319](https://github.com/ipython/ipywidgets/pull/319))  
+- The widget comm target name was renamed to `jupyter.widget` (ref [#311](https://github.com/ipython/ipywidgets/pull/311))  
 
 # Release Statistics
 TODO
