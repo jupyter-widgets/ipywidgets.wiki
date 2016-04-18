@@ -30,7 +30,3 @@ Most of the widget code from the ipywidgets 4.x series should still work in ipyw
 - A new comm is used to cross validate the frontend version to the backend version once the frontend is loaded.  Kernel authors will need to implement a target handler for this comm, and send their expected front-end version once a comm has been opened.  Optionally the kernel can then wait for the response from the frontend, letting the kernel know whether or not it’s compatible (ref [#303](https://github.com/ipython/ipywidgets/pull/303), [#319](https://github.com/ipython/ipywidgets/pull/319))  
 - The widget comm target name was renamed to `jupyter.widget` (ref [#311](https://github.com/ipython/ipywidgets/pull/311))  
 
-# Release Statistics
-TODO
-# Index of Pull Requests
-TODO
