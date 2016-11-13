@@ -17,6 +17,8 @@ Most of the widget code from the ipywidgets 4.x series should still work in ipyw
 - All of the 4.x styling API has been deprecated in favor of the new Layout based API (ref [#219](https://github.com/ipython/ipywidgets/pull/219), [#272](https://github.com/ipython/ipywidgets/pull/272), [#298](https://github.com/ipython/ipywidgets/pull/298), [#309](https://github.com/ipython/ipywidgets/pull/309))
 - The css class names applied to widgets have been changed so that they no longer have an ipy prefix (ref [#326](https://github.com/ipython/ipywidgets/pull/326))  
 - ipywidgets has upgraded its traitlets dependency to traitlets 4.1.  The new traitlets API should be used because the old one is deprecated (ref [#327](https://github.com/ipython/ipywidgets/pull/327))  
+- `Checkbox` widgets now display their description to the right of the checkbox rather than the left, and the description width is fixed.
+- The `visible` property no longer determines the visibilty of a widget. To hide a widget while allowing it to take up space in the layout, set `w.layout.visibility = 'hidden'`; to show the widget, set `w.layout.visibility = 'visible'`. To hide the widget and remove it from the layout, set `w.layout.display = 'none'`; to make it visible again, set `w.layout.display` back to the value it had before you hid it (typically either `'flex'` or `''`, though the best approach is probably to cache the original value).
 
 
 ##Widget Author Focused
