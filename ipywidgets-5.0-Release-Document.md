@@ -10,7 +10,7 @@ Most of the widget code from the ipywidgets 4.x series should still work in ipyw
 - For IPython 3.x widgets to ipywidgets 4.0 (the first standalone release of the widgets), see [this wiki page](ipywidgets-4.0-Release-Document)  
 - For IPython 2.x widgets to IPython 3.x widget, see [this wiki page](https://github.com/ipython/ipython/wiki/IPython-3.0-comm-and-widget-migration-document)  
 
-##User Focused
+## User Focused
 - The default widths for widgets have changed so there are short and long widgets, which share widths (ref [#208](https://github.com/ipython/ipywidgets/pull/208), [#221](https://github.com/ipython/ipywidgets/pull/221))  
 - The padding and margin of the widget area has been changed so widgets left align to the edge of cells (ref [#211](https://github.com/ipython/ipywidgets/pull/211))  
 - All widgets now have a default margin of 2px (ref [#216](https://github.com/ipython/ipywidgets/pull/216)) 
@@ -21,12 +21,12 @@ Most of the widget code from the ipywidgets 4.x series should still work in ipyw
 - The `visible` property no longer determines the visibilty of a widget. To hide a widget while allowing it to take up space in the layout, set `w.layout.visibility = 'hidden'`; to show the widget, set `w.layout.visibility = 'visible'`. To hide the widget and remove it from the layout, set `w.layout.display = 'none'`; to make it visible again, set `w.layout.display` back to the value it had before you hid it (typically either `'flex'` or `''`, though the best approach is probably to cache the original value).
 
 
-##Widget Author Focused
+## Widget Author Focused
 - The deprecated Javascript function `WidgetManager.create_model` was removed, use `WidgetManager.new_widget` or `WidgetManager.new_model` instead (ref [#217](https://github.com/ipython/ipywidgets/pull/217))  
 - The deprecated Javascript function `WidgetView.after_displayed` was removed, use the `WidgetView.displayed` promise or `displayed` event instead (ref [#217](https://github.com/ipython/ipywidgets/pull/217))  
 - Widget definitions in the frontend are now expected to have default values defined (ref [#304](https://github.com/ipython/ipywidgets/pull/304))  
 
-##Kernel Author Focused
+## Kernel Author Focused
 - Kernel authors no longer need to implement the `CommInfo` widget, a comm_info message is now built into the Jupyter msg spec. (ref [#175](https://github.com/ipython/ipywidgets/pull/175))  
 - `Jupyter` is used instead of `IPython` in the backend widget registry (ref [#299](https://github.com/ipython/ipywidgets/pull/299))  
 - A new comm is used to cross validate the frontend version to the backend version once the frontend is loaded.  Kernel authors will need to implement a target handler for this comm, and send their expected front-end version once a comm has been opened.  Optionally the kernel can then wait for the response from the frontend, letting the kernel know whether or not it’s compatible (ref [#303](https://github.com/ipython/ipywidgets/pull/303), [#319](https://github.com/ipython/ipywidgets/pull/319))  
